@@ -8,4 +8,4 @@ Allo spegnimento non interviene sul tracking del telescopio.
 
 *Ricordiamo che il telescopio viene portato in posizione di flat alla pressione del tasto Flat presente nella sezione Telescopio.
 
-* [pagina precedente ](https://github.com/ara-astronomia/crac-client/wiki/Luce-Flat) `     `[pagina seguente](https://github.com/ara-astronomia/crac-client/wiki/Luce-Cupola)
+* [pagina precedente ](https://github.com/ara-astronomia/crac-client/wiki/Power-CCD) `     `[pagina seguente](https://github.com/ara-astronomia/crac-client/wiki/Luce-Cupola)
