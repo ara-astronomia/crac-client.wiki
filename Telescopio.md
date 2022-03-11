@@ -13,5 +13,7 @@ Al raggiungimento mette il telescopio nella condizione di No_tracking (velocità
 
 4. Park: porta il telescopio nella posizione di park e lo mette nella condizione di No_tracking (velocità 0)
 
+* [pagina precedente ](https://github.com/ara-astronomia/crac-client/wiki/Tetto) `     `[pagina seguente](https://github.com/ara-astronomia/crac-client/wiki/Tende)
+
 I pulsanti Sync, Park e Flat non cambiano di colore essendo delle condizioni volatili.
 
