@@ -1,10 +1,14 @@
 Lo stato delle tende è gestibile e controllabile in tre parti della gui.
 * i Pulsanti:
 
-Sono presenti due pulsanti, uno relativo all'attivazione e uno alla calibrazione.
+Sono presenti due pulsanti, uno relativo all'attivazione e uno alla calibrazione. ![button_tende](https://user-images.githubusercontent.com/29541165/157862528-02872494-5a20-49dd-8107-6ce6071e622a.png)
+
 L'attivazione delle tende rende attivi i comandi sui motori che ne controllano l'apertura/chiusura e gli encoder di lettura di posizione (grado di apertura delle tende).
-Una volta attivate le tende CRaC legge la posizione del telescopio, comanda l'azionemanto dei motori, scrive il valore di apertura raggiunto (aggioranamento dinamico)  nella sezione "Tende" (etichette "Est" e "Ovest") e scrive lo status nelle etichette "Tenda Ovest" e "Tenda Est" nella sezione "Status Crac".
-le Etichette
+Una volta attivate le tende, CRaC legge la posizione del telescopio, comanda l'azionemanto dei motori, scrive il valore di apertura raggiunto (aggioranamento dinamico)  nella sezione "Tende" (etichette "Est" e "Ovest") e scrive lo status nelle etichette "Tenda Ovest" e "Tenda Est" nella sezione "Status Crac".
+
+I pulsanti sono attivi solo se lo status del Tetto è Aperto.
+L'attivazione delle tende non è vincolante per l'utilizzo di tutti gli altri controlli presenti in CRaC.
+
 
 
 ***
