@@ -36,3 +36,4 @@ Per questo non appena l'UPS comunicherà a CRaC la mancanza della tensione della
 
 ![volt](https://user-images.githubusercontent.com/29541165/157845758-4d9dacfa-2e1f-4e2e-b58d-b2a32db3bddd.png)
 
+* [pagina precedente ](https://github.com/ara-astronomia/crac-client/wiki/Status-CRaC) `     `[Inizio](https://github.com/ara-astronomia/crac-client/wiki/Manuale-di-CRaC-(Control-Roof-and-Curtains-by-ARA))
