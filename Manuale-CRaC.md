@@ -11,13 +11,18 @@ La finestra di controllo presenta una serie di pulsanti, una serie di etichette 
 > Ogni pulsante genera un cambio di stato del device a cui è dedicato, il cambio di colore evidenzia il cambio di stato del device
 * Etichette
 > Le etichette indicano lo stato/valori dei device ad esse collegate. Le etichette che indicano valori non cambiano di colore, quelle che inicano lo stato o gli errori/anomalie oltre al testo modificano il loro colore.
-* Grafica tetto tende  
+* Grafica tetto tende
+> La finestra di rappresentazione della specola serve a visualizzare lo stato del tetto (aperto o chiuso) e lo stato delle tende la cui rappresentazione del grado di apertura viene dimamicamente aggiornata in tempo reale.
+* Grafica Meteo e Alimentazione
+> Gli strumenti (gauge) nella parte bassa della gui indicano in tempo reale le condizioni della temperatura, dell'unidità e del vento registrate dalla centralina meteo, lo strumento dell'alimentazione segnala lo stato della tensione di alimentazione.
+Lo scopo di questi strumenti non è solo quella di indicarci i valori letti. Al loro interno sono rappresentati anche dei limiti il cui scopoè spiegato nel capitolo Gauge  
  
 
 ## > 1. Tetto
+## > 2. Gauge 
 
-***
-Questo pulsante permette l'apertura e la chiusura del tetto. Alla pressione 
+
+ 
 
 
 
