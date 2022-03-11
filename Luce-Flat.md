@@ -1,2 +1,10 @@
-in writ
-![luce_cupola](https://user-images.githubusercontent.com/29541165/157864177-d0156666-11d5-4bc2-acee-c69aa13a0004.png)
+Questo pulsante effettua due operazioni.
+
+----aggiungere immagine----
+
+Accende il pannello del flat e rimette il telescopio in velocità di tracking*, questo affinché i flat vengano fatti con il telescopio in movimento.
+
+Allo spegnimento non interviene sul tracking del telescopio.
+
+*Ricordiamo che il telescopio viene portato in posizione di flat alla pressione del tasto Flat presente nella sezione Telescopio.
+
