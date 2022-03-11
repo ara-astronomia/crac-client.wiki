@@ -6,4 +6,4 @@ Benvenuti nel manuale di CRaC (Control Roof and Curtains by ARA)
 
 ***
 ## _**INDICE**_
-> [Start](https://github.com/ara-astronomia/crac-client/wiki/Indice#start)
+
