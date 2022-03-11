@@ -14,12 +14,9 @@ La finestra di controllo presenta una serie di pulsanti, una serie di etichette 
 * Grafica tetto tende
 > La finestra di rappresentazione della specola serve a visualizzare lo stato del tetto (aperto o chiuso) e lo stato delle tende la cui rappresentazione del grado di apertura viene dimamicamente aggiornata in tempo reale.
 * Grafica Meteo e Alimentazione
-> Gli strumenti (gauge) nella parte bassa della gui indicano in tempo reale le condizioni della temperatura, dell'unidità e del vento registrate dalla centralina meteo, lo strumento dell'alimentazione segnala lo stato della tensione di alimentazione.
+> Gli strumenti (gauge) nella parte bassa della gui indicano in tempo reale le condizioni della temperatura, dell'umidità e del vento registrate dalla centralina meteo, lo strumento dell'alimentazione segnala lo stato della tensione di alimentazione.
 Lo scopo di questi strumenti non è solo quella di indicarci i valori letti. Al loro interno sono rappresentati anche dei limiti il cui scopoè spiegato nel capitolo [Gauge](Gauge)  
- 
 
-## > 1. Tetto
-## > 2. Gauge 
 
 
  
