@@ -32,7 +32,7 @@ questo strumento pone limiti di operabilità, avvertendo del raggiungimento dell
 
 ### Tensione di Alimentazione
 questo strumento pone limiti di operabilità indiretta, le soglie non verranno raggiunte se non quando il gruppo di continuità avrà esaurito la riserva di carica.
-Per questo non appena l'UPS cominichera a CRaC la mancanza della tensione della rete di distribuzione, il sistema verrà messo in sicurezza secondo la procedura descritta
+Per questo non appena l'UPS comunicherà a CRaC la mancanza della tensione della rete di distribuzione, il sistema verrà messo in sicurezza secondo la procedura descritta
 
 ![volt](https://user-images.githubusercontent.com/29541165/157845758-4d9dacfa-2e1f-4e2e-b58d-b2a32db3bddd.png)
 
