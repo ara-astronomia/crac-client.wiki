@@ -9,7 +9,7 @@ Si basa sul calcolo del tempo trascorso dall'accensione per Power Telescopio (FS
 In futuro potrebbe essere eliminato
 
 3. Flat: permette al telescopio di raggiungere la posizione di Flat.
-Al raggiungimento mette il telescopio nella condizione di No_tracking (velocità 0) e resta in questa condizione fino alla pressione del tasto Power Flat, per dare il tempo di impostare le sequenze di ripresa per i file di calibrazione.
+Al raggiungimento mette il telescopio nella condizione di No_tracking (velocità 0) e resta in questa condizione fino alla pressione del tasto [Power Flat](https://github.com/ara-astronomia/crac-client/wiki/Luce-Flat), per dare il tempo di impostare le sequenze di ripresa per i file di calibrazione.
 
 4. Park: porta il telescopio nella posizione di park e lo mette nella condizione di No_tracking (velocità 0)
 
