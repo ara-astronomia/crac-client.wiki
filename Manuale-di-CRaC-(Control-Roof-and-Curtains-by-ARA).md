@@ -7,5 +7,5 @@ Benvenuti nel manuale di CRaC
 ## _**INDICE**_
 * [Start](https://github.com/ara-astronomia/crac-client/wiki/Start)
 * [Gauge](https://github.com/ara-astronomia/crac-client/wiki/Gauge)
-* [Tetto](https://github.com/ara-astronomia/crac-client/wiki/Gauge)
+* [Tetto](https://github.com/ara-astronomia/crac-client/wiki/Tetto)
 
