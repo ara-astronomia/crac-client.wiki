@@ -1,4 +1,4 @@
-Gli strumenti rappresentato oltre allo stato del valore a cui si riferiscono, anche dei limiti di alert e dei limiti di operabilità.
+Gli strumenti rappresentano oltre allo stato del valore a cui si riferiscono, anche dei limiti di alert e dei limiti di operabilità.
 Negli strumenti sono di solito rappresentati 3 range, ai quali corrispondo la zona di lavoro (bianco), una zona di alert (arancio) e una zona pericolo (rossa) raggiunta la quale CRaC esegue in automatico una serie di operazioni di messa in sicurezza del sistema.
 CRaC gestisce i tre range in maniera diversa:
 1. **Bianco** permette il normale utilizzo del telescopio 
