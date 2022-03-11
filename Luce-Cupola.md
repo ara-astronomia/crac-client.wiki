@@ -8,5 +8,5 @@ Con Autolight attivato, quando il telescopio sarà in fase di puntamento (slewin
 
 Questa funzione è stata implementata per permettere il controllo visivo del telescopio tramite la video [Camera Foscam](https://github.com/ara-astronomia/crac-client/wiki/Video-Camera).
 
-* [pagina precedente ](https://github.com/ara-astronomia/crac-client/wiki/Luce-Flat) `     `[pagina seguente](https://github.com/ara-astronomia/crac-client/wiki/Satus_CRaC)
+* [pagina precedente ](https://github.com/ara-astronomia/crac-client/wiki/Luce-Flat) `     `[pagina seguente](https://github.com/ara-astronomia/crac-client/wiki/Status_CRaC)
 
