@@ -1,1 +1,2 @@
-Welcome to the crac-client wiki!
+Benvenuti nel manuale di CRaC (Control Roof and Curtains by ARA)
+Indice
