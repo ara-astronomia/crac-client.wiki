@@ -25,3 +25,8 @@ questo strumento pone limiti di operabilità, avvertendo del raggiungimento dell
 questo strumento pone limiti di operabilità, avvertendo del raggiungimento delle diverse soglie di alert e di pericolo al raggiungimento della quale interviene automaticamente la procedura di messa in sicurezza. In particolare nell'immagine vengono rappresentate in bianco la zona di lavoro fino alla velocità di 15Km/h, in arancione la zona di alert compresa tra 15 e 20Km/h, ed in rosso la zona di pericolo per valori > 20Km/h
 ![wind](https://user-images.githubusercontent.com/29541165/157844027-cdc23cb5-f219-4b42-83ae-2686c7c419c8.png)
 
+### Tensione di Alimentazione
+questo strumento pone limiti di operabilità indiretta, le soglie non verranno raggiunte se non quando il gruppo di continuità avrà esaurito la riserva di carica.
+Per questo non appena l'UPS cominichera a CRaC la mancanza della tensione della rete di distribuzione, il sistema verrà messo in sicurezza secondo la procedura descritta
+![volt](https://user-images.githubusercontent.com/29541165/157845758-4d9dacfa-2e1f-4e2e-b58d-b2a32db3bddd.png)
+
