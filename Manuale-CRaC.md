@@ -7,7 +7,14 @@ CRaCè il sistema sviluppato in Python dall'ARA (Associazione Romana Astrofili) 
 ### Start
 La finestra di controllo presenta una serie di pulsanti, una serie di etichette di testo, una parte grafica per la visualizzazione dello stato della specola.
 * Pulsanti
-1. 
+
+*** All'avvio dell'applicazione i pulsanti si presentano tutti di colore rosso, che sta ad indicare lo stato di spento/chiuso/inattivo.
+ 
+
+## > 1. Tetto
+
+***
+Questo pulsante permette l'apertura e la chiusura del tetto. Alla pressione 
 
 
 
