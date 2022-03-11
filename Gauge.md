@@ -9,7 +9,7 @@ CRaC gestisce i tre range in maniera diversa:
 * Chiude il tetto
 Al ritorno alle normali condizioni di lavor sarà possibile riprendere la sessione di lavoro, la sincronizzazione del telescopio non viene persa.
  
-### Temperatura
+# Temperatura
 questo strumento non pone limiti di operabilità ma avverte solo del raggiungimento di temperature oltre le quali non risulta conveniente lavorare. In particolare nell'imagine vengono rappresentata in arancione una zona di alert che va dai 25° ai 30°, 
 ![temp](https://user-images.githubusercontent.com/29541165/157837083-49c1cd92-ab7f-4b24-ad33-1d10ed1e9345.png)
 
