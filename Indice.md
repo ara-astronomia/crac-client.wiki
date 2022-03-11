@@ -6,7 +6,7 @@ La finestra di controllo presenta una serie di pulsanti, una serie di etichette 
 > All'avvio dell'applicazione i pulsanti si presentano tutti di colore rosso, ad indicare lo stato di spento/chiuso/inattivo.
 > Ogni pulsante genera un cambio di stato del device a cui è dedicato, il cambio di colore evidenzia il cambio di stato del device
 * Etichette
-> Le etichette indicano lo stato/valori dei device ad esse collegate. Le etichette che indicano valori non cambiano di colore, quelle che inicano lo stato o gli errori/anomalie oltre al testo modificano il loro colore.
+> Le etichette indicano lo stato/valori dei device ad esse collegate. Le etichette che indicano valori non cambiano di colore, quelle che indicano lo stato o gli errori/anomalie oltre al testo modificano il loro colore.
 * Grafica tetto tende
 > La finestra di rappresentazione della specola serve a visualizzare lo stato del tetto (aperto o chiuso) e lo stato delle tende la cui rappresentazione del grado di apertura viene dimamicamente aggiornata in tempo reale.
 * Grafica Meteo e Alimentazione
