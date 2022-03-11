@@ -1,7 +1,7 @@
 CRaC (Control Roof and Curtains)
 
 ### Start
-La finestra di controllo presenta una serie di pulsanti, una serie di etichette di testo, una parte grafica per la visualizzazione dello stato della specola e un'altra parte grafica in cui sono riportate le considzioni meteo e lo stato dell'alimentazione gestita dal gruppo di continuità (UPS)
+La finestra di controllo presenta una serie di pulsanti, una serie di etichette di testo, una parte grafica per la visualizzazione dello stato della specola e un'altra parte grafica in cui sono riportate le condizioni meteo e lo stato dell'alimentazione gestita dal gruppo di continuità (UPS)
 * Pulsanti
 > All'avvio dell'applicazione i pulsanti si presentano tutti di colore rosso, ad indicare lo stato di spento/chiuso/inattivo.
 > Ogni pulsante genera un cambio di stato del device a cui è dedicato, il cambio di colore evidenzia il cambio di stato del device
