@@ -1,1 +1,12 @@
-in write
+in questa sezione sono presenti due sottosezioni che riguardano lo stato del telescopio e delle tende.
+
+E' inoltre presente nella parte inferiore una barra di testo che riposta eventuali anomalie e/o errori del sistema.
+
+La parte relativa al telescopio presenta tre etichette. 
+* La prima indica  lo stato del.....
+* la seconda indica lo stato del telescopio che può essere Traking On, Tracking OFF, Parking o Flatter
+* la terza ci deve se è in slewing
+
+La parte relativa alle tende ci dice per ogni tenda se risulta Disattivata, Aperta o Chiusa. Lo stato Disattivo è anche evidenziato dal colore Rosso
+
+
