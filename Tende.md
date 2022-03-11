@@ -7,6 +7,7 @@ L'attivazione delle tende rende attivi i comandi sui motori che ne controllano l
 Una volta attivate le tende, CRaC legge la posizione del telescopio, comanda l'azionamento dei motori, scrive il valore di apertura raggiunto (aggioranamento dinamico)  nella sezione "Tende" (etichette "Est" e "Ovest") 
 
 ![altezza_tende](https://user-images.githubusercontent.com/29541165/157862774-5f532b53-869d-443e-8599-55326bffc8ba.png)
+
 e scrive lo status nelle etichette "Tenda Ovest" e "Tenda Est" nella sezione "Status Crac".
 
 ![status_tende](https://user-images.githubusercontent.com/29541165/157862902-a0b54932-8679-42e9-8210-061708844996.png)
