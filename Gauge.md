@@ -4,9 +4,9 @@ CRaC gestisce i tre range in maniera diversa:
 1. **Bianco** permette il normale utilizzo del teleascopio 
 2. **Arancio** permette l'utilizzo del sistema ma lancia un alert di pericolo e cambiando il colore della gui in arancione
 3. **Rosso** Quando uno dei parametri raggiunge questa zona CRaC mette in sicurezza il sistema.
-> Porta il telescopio in posizione di park
-> Abbassa completamente le tende
-> Chiude il tett0
+* Porta il telescopio in posizione di park
+* Abbassa completamente le tende
+* Chiude il tett0
  
 Temperatura* 
 questo strumento non pone limiti di operabilità ma avverte solo del raggiungimento di temperature oltre le quali non risulta conveniente lavorare. In particolare nell'imagine vengono rappresentata in arancione una zona di alert che va dai 25° ai 30°, 
