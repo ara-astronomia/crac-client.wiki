@@ -1,7 +1,6 @@
 In fase di sviluppo.
 
-E' prevista l'integrazione della camera Foscam in Crac.
-
+E' prevista l'integrazione della camera Foscam.
 L'utilizzo della camera risulterà indispensabile nelle connessioni remote affinche si possano monitorare i movimenti del telescopio delle tende e del tetto.
 
 Nella gui verrà realizzata una sezione per il controllo dei movimenti della camera tramite una serie di pulsanti (Pan Tilt), oltre al controllo dell'illuminazione IR.
