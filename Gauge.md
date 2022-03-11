@@ -21,4 +21,7 @@ questo strumento non pone limiti di operabilità ma avverte solo del raggiungime
 ### Umidità
 questo strumento pone limiti di operabilità, avvertendo del raggiungimento delle diverse soglie di alert e di pericolo al raggiungimento della quale interviene automaticamente la procedura di messa in sicurezza. In particolare nell'immagine vengono rappresentate in bianco la zona di lavoro fino alla percentuale dell'80%, in arancione la zona di alert compresa tra 80% e 90%, ed in rosso la zona di pericolo per valori > 90%
 ![humidity](https://user-images.githubusercontent.com/29541165/157840729-f2f5f423-3d7c-47a6-9844-0af4ef40db1a.png)
+### Velocità del vento
+questo strumento pone limiti di operabilità, avvertendo del raggiungimento delle diverse soglie di alert e di pericolo al raggiungimento della quale interviene automaticamente la procedura di messa in sicurezza. In particolare nell'immagine vengono rappresentate in bianco la zona di lavoro fino alla velocità di 15Km/h, in arancione la zona di alert compresa tra 15 e 20Km/h, ed in rosso la zona di pericolo per valori > 20Km/h
+![wind](https://user-images.githubusercontent.com/29541165/157844027-cdc23cb5-f219-4b42-83ae-2686c7c419c8.png)
 
