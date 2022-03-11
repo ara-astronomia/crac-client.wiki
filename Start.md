@@ -14,7 +14,7 @@ La finestra di controllo presenta una serie di pulsanti, una serie di etichette 
 > Gli strumenti (gauge) nella parte bassa della gui indicano in tempo reale le condizioni della temperatura, dell'umidità e del vento registrate dalla centralina meteo, lo strumento dell'alimentazione segnala lo stato della tensione di alimentazione.
 Lo scopo di questi strumenti non è solo quella di indicarci i valori letti. Al loro interno sono rappresentati anche dei limiti come spiegato nel capitolo [Gauge](Gauge)  
 
-
+* [pagina seguente]((https://github.com/ara-astronomia/crac-client/wiki/Tetto))
 
  
 
