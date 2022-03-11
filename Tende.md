@@ -20,6 +20,4 @@ E' una procedura di check e di ripristino dei corretti valori min e max.
 Qualora questi non corrispondano a quelli impostati CraC provvederà al loro ripristino.
 Si è pensato con questa procedura di ovviare ad eventuali errori di posizione derivanti da accumuli di errori meccanici. 
 
-
-
-***
+* [pagina precedente ](https://github.com/ara-astronomia/crac-client/wiki/Telescopio) `     `[pagina seguente](https://github.com/ara-astronomia/crac-client/wiki/Power-Telescopio)
