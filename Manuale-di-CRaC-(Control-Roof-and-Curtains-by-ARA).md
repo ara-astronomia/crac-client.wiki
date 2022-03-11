@@ -16,4 +16,5 @@ Benvenuti nel manuale di CRaC
 * [Luce Cupola](https://github.com/ara-astronomia/crac-client/wiki/Luce-Cupola)
 * [Status Crac](https://github.com/ara-astronomia/crac-client/wiki/Status-CRaC)
 * [Gauge](https://github.com/ara-astronomia/crac-client/wiki/Gauge)
+* [Video Camera](https://github.com/ara-astronomia/crac-client/wiki/Video-Camera)
 
