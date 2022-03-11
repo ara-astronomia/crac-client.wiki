@@ -11,3 +11,5 @@ Il sistema è dotato di una serie di sicurezze, per cui la chiusura del tetto di
 
 Allo stato del tetto è collegato anche il controllo delle tende.
 Lo stato di chiuso del tetto non permette l'attivazione delle tende
+
+* [pagina precedente ](https://github.com/ara-astronomia/crac-client/wiki/Start) `     `[pagina seguente](https://github.com/ara-astronomia/crac-client/wiki/Telescopio)
