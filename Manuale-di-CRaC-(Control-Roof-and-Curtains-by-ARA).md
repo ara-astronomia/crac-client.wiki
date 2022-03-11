@@ -8,4 +8,10 @@ Benvenuti nel manuale di CRaC
 * [Start](https://github.com/ara-astronomia/crac-client/wiki/Start)
 * [Gauge](https://github.com/ara-astronomia/crac-client/wiki/Gauge)
 * [Tetto](https://github.com/ara-astronomia/crac-client/wiki/Tetto)
+* [Tende](https://github.com/ara-astronomia/crac-client/wiki/Tende)
+* [Power telescopio](https://github.com/ara-astronomia/crac-client/wiki/Power-Telescopio)
+* [Power CCD](https://github.com/ara-astronomia/crac-client/wiki/Power-CCD)
+* [Luce Flat](https://github.com/ara-astronomia/crac-client/wiki/Luce-Flat)
+* [Luce Cupola](https://github.com/ara-astronomia/crac-client/wiki/Luce-Cupola)
+* [Status Crac](https://github.com/ara-astronomia/crac-client/wiki/Status-CRaC)
 
