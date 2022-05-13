@@ -16,6 +16,6 @@ Benvenuti nel manuale di CRaC
 * [Luce Cupola](https://github.com/ara-astronomia/crac-client/wiki/Luce-Cupola)
 * [Stato di Crac](https://github.com/ara-astronomia/crac-client/wiki/Status-CRaC)
 * [Dati Alimentazione](https://github.com/ara-astronomia/crac-client/wiki/Dati-Alimentazione)
-* [Dati Meteo]https://github.com/ara-astronomia/crac-client/wiki/Dati-Meteo
+* [Dati Meteo](https://github.com/ara-astronomia/crac-client/wiki/Dati-Meteo)
 * [Video Camera](https://github.com/ara-astronomia/crac-client/wiki/Video-Camera)
 
