@@ -14,7 +14,7 @@ Benvenuti nel manuale di CRaC
 * [Power CCD](https://github.com/ara-astronomia/crac-client/wiki/Power-CCD)
 * [Luce Flat](https://github.com/ara-astronomia/crac-client/wiki/Luce-Flat)
 * [Luce Cupola](https://github.com/ara-astronomia/crac-client/wiki/Luce-Cupola)
-* [Stato di Crac](https://github.com/ara-astronomia/crac-client/wiki/Status-CRaC)
+* [Stato di Crac](https://github.com/ara-astronomia/crac-client/wiki/Stato-di-CRaC)
 * [Dati Alimentazione](https://github.com/ara-astronomia/crac-client/wiki/Dati-Alimentazione)
 * [Dati Meteo](https://github.com/ara-astronomia/crac-client/wiki/Dati-Meteo)
 * [Video Camera](https://github.com/ara-astronomia/crac-client/wiki/Video-Camera)
