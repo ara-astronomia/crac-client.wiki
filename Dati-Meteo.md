@@ -25,3 +25,5 @@ questo strumento pone limiti di operabilità, avvertendo del raggiungimento dell
 ### Velocità del vento
 questo strumento pone limiti di operabilità, avvertendo del raggiungimento delle diverse soglie di alert e di pericolo al raggiungimento della quale interviene automaticamente la procedura di messa in sicurezza. In particolare nell'immagine vengono rappresentate in bianco la zona di lavoro fino alla velocità di 15Km/h, in arancione la zona di alert compresa tra 15 e 20Km/h, ed in rosso la zona di pericolo per valori > 20Km/h
 
+
+* [pagina precedente ](https://github.com/ara-astronomia/crac-client/wiki/Status-CRaC) `     `[pagina successiva](https://github.com/ara-astronomia/crac-client/wiki/Video-Camera)
