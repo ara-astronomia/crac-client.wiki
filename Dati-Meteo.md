@@ -29,4 +29,4 @@ questo strumento pone il operabilità a 0
 ### Barometro
 visualizza il valore della pressione atmosferica
 
-* [pagina precedente ](https://github.com/ara-astronomia/crac-client/wiki/Status-CRaC) `     `[pagina successiva](https://github.com/ara-astronomia/crac-client/wiki/Dati-Alimentazione)
+* [pagina precedente ](https://github.com/ara-astronomia/crac-client/wiki/Stato-Alimentazione---UPS) `     `[pagina precedente ](https://github.com/ara-astronomia/crac-client/wiki/Manuale-di-CRaC-(Control-Roof-and-Curtains-by-ARA))
