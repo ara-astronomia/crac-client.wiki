@@ -6,4 +6,4 @@ Un Sottosezione "Telescopio" al cui interno due etichette visualizzano il valore
 
 ![Stato Tende](https://user-images.githubusercontent.com/29541165/168606512-1db4a3be-5114-4906-be26-ef0b834554f5.png)
 
-* [pagina precedente ](https://github.com/ara-astronomia/crac-client/wiki/Telescopio) `     `[pagina seguente](https://github.com/ara-astronomia/crac-client/wiki/Power-Telescopio)
+* [pagina precedente ](https://github.com/ara-astronomia/crac-client/wiki/Alimentatori-e-Luci) `     `[pagina seguente](https://github.com/ara-astronomia/crac-client/wiki/Stato-di-CRaC)
