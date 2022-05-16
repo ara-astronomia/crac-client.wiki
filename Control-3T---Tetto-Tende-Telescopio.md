@@ -27,6 +27,23 @@ in questa sezione sono presenti quattro pulsanti.
 * I pulsanti Sync, Park e Flat non cambiano di colore essendo delle condizioni volatili.
 * Allo stato del tetto è collegato anche il controllo del movimento delle tende. Lo stato di chiuso del tetto non permette l'attivazione delle tende
 ***
-pippo
+> Tende:
+Lo stato delle tende è gestibile e controllabile in tre parti della gui.
+
+    i Pulsanti: Sono presenti due pulsanti, uno relativo all'attivazione e uno alla calibrazione.
+
+button_tende
+
+L'attivazione delle tende rende attivi i comandi sui motori che ne controllano l'apertura/chiusura e gli encoder di lettura di posizione (grado di apertura delle tende). Una volta attivate le tende, CRaC legge la posizione del telescopio, comanda l'azionamento dei motori, scrive il valore di apertura raggiunto (aggioranamento dinamico) nella sezione "Tende" (etichette "Est" e "Ovest")
+
+altezza_tende
+
+e scrive lo status nelle etichette "Tenda Ovest" e "Tenda Est" nella sezione "Status Crac".
+
+status_tende
+
+I pulsanti sono attivi solo se lo status del Tetto è Aperto. L'attivazione delle tende non è vincolante per l'utilizzo di tutti gli altri controlli presenti in CRaC.
+
+Il pulsante calibrazione provvede la lettura del valore degli encoder nella posizone di chiusura e in quella di apertura massima. E' una procedura di check e di ripristino dei corretti valori min e max. Qualora questi non corrispondano a quelli impostati CraC provvederà al loro ripristino. Si è pensato con questa procedura di ovviare ad eventuali errori di posizione derivanti da accumuli di errori meccanici.
 
 * [pagina precedente ](https://github.com/ara-astronomia/crac-client/wiki/Start) `     `[pagina seguente](https://github.com/ara-astronomia/crac-client/wiki/Telescopio)
