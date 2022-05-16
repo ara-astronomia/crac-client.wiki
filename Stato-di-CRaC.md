@@ -1,5 +1,8 @@
 in questa sezione sono presenti due sottosezioni che riguardano lo stato del telescopio e delle tende.
 
+![Stato di CRaC](https://user-images.githubusercontent.com/29541165/168626019-efc693e1-1613-4049-b756-875362bdbbcf.png)
+
+
 E' inoltre presente nella parte inferiore una barra di testo che riposta eventuali anomalie e/o errori del sistema.
 
 La parte relativa al telescopio presenta tre etichette. 
