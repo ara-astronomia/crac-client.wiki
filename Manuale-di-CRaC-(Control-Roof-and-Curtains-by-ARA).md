@@ -11,7 +11,8 @@ Benvenuti nel manuale di CRaC
 * [Alimentatore e Luci](https://github.com/ara-astronomia/crac-client/wiki/Alimentatori-e-Luci)
 * [Stato Tende](https://github.com/ara-astronomia/crac-client/wiki/Stato-Tende)
 * [Stato di Crac](https://github.com/ara-astronomia/crac-client/wiki/Stato-di-CRaC)
+* [Videocamere](https://github.com/ara-astronomia/crac-client/wiki/Video-Camere)
 * [Stato Alimentazione UPS](https://github.com/ara-astronomia/crac-client/wiki/Stato-Alimentazione---UPS)
 * [Dati Meteo](https://github.com/ara-astronomia/crac-client/wiki/Dati-Meteo)
-* [Videocamere](https://github.com/ara-astronomia/crac-client/wiki/Video-Camere)
+
 
