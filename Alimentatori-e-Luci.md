@@ -32,4 +32,4 @@ Allo spegnimento non interviene sul tracking del telescopio.
 * Con Autolight attivato, quando il telescopio sarà in fase di puntamento (slewing) le luci della cupola si accenderanno automaticamente per poi spegnersi quando lo strumento avrà raggiunto la posizione del target.
 * Questa funzione è stata implementata per permettere il controllo visivo del telescopio tramite le [video camere](https://github.com/ara-astronomia/crac-client/wiki/Video-Camere) di sorveglianza 
 
-* [pagina precedente ](https://github.com/ara-astronomia/crac-client/wiki/Control-3T---Tetto-Tende-Telescopio) `     `[pagina seguente](https://github.com/ara-astronomia/crac-client/wiki/Power-CCD)
+* [pagina precedente ](https://github.com/ara-astronomia/crac-client/wiki/Control-3T---Tetto-Tende-Telescopio) `     `[pagina seguente](https://github.com/ara-astronomia/crac-client/wiki/Stato-Tende)
