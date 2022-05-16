@@ -19,11 +19,11 @@ In questa sezione sono presenti i pulsanti che controllano 4 dispositivi.
 
 Questo pulsante effettua due operazioni.
 
-Accende il pannello del flat e reimposta il telescopio in velocità di tracking*, questo affinché i flat vengano fatti con il telescopio in movimento.
+Accende il pannello del flat e reimposta il telescopio in modalità **_"tracking ON"_***, questo affinché i flat vengano fatti con il telescopio in movimento.
 
 Allo spegnimento non interviene sul tracking del telescopio.
 
-*Ricordiamo che il telescopio viene portato in posizione di flat alla pressione del tasto Flat presente nella sezione [Control 3T](https://github.com/ara-astronomia/crac-client/wiki/Control-3T---Tetto-Tende-Telescopio).
+*_Ricordiamo che il telescopio viene portato in posizione di flat e messo in modalità **_tracking OFF_** alla pressione del tasto Flat presente nella sezione [Control 3T](https://github.com/ara-astronomia/crac-client/wiki/Control-3T---Tetto-Tende-Telescopio)._
 
 
 * [pagina precedente ](https://github.com/ara-astronomia/crac-client/wiki/Tende) `     `[pagina seguente](https://github.com/ara-astronomia/crac-client/wiki/Power-CCD)
