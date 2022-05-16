@@ -25,22 +25,23 @@ in questa sezione sono presenti quattro pulsanti.
 * Park: porta il telescopio nella posizione di park e lo mette nella condizione di No_tracking (velocità 0)
 
 * I pulsanti Sync, Park e Flat non cambiano di colore essendo delle condizioni volatili.
+Nella sezione Status Crac
+
+
 * Allo stato del tetto è collegato anche il controllo del movimento delle tende. Lo stato di chiuso del tetto non permette l'attivazione delle tende
 ***
 > Tende:
 Lo stato delle tende è gestibile e controllabile in tre parti della gui.
 
-    i Pulsanti: Sono presenti due pulsanti, uno relativo all'attivazione e uno alla calibrazione.
+Sono presenti due pulsanti, uno relativo all'attivazione e uno alla calibrazione.
 
-button_tende
+L'attivazione delle tende rende attivi i comandi sui motori che ne controllano l'apertura/chiusura e gli encoder di lettura di posizione (grado di apertura delle tende). Una volta attivate le tende, CRaC legge la posizione del telescopio, comanda l'azionamento dei motori, scrive il valore di apertura raggiunto (aggioranamento dinamico) nella cornice "Tende" (etichette "Est" e "Ovest") della sezione grafica Stato Tende e visualizza graficamente il grado di apertura.
 
-L'attivazione delle tende rende attivi i comandi sui motori che ne controllano l'apertura/chiusura e gli encoder di lettura di posizione (grado di apertura delle tende). Una volta attivate le tende, CRaC legge la posizione del telescopio, comanda l'azionamento dei motori, scrive il valore di apertura raggiunto (aggioranamento dinamico) nella sezione "Tende" (etichette "Est" e "Ovest")
+![Stato Tende](https://user-images.githubusercontent.com/29541165/168603845-e8294e14-5f87-4b5c-99d4-a412bd897971.png)
 
-altezza_tende
+e ne scrive lo status nelle etichette "Tenda Ovest" e "Tenda Est" nella sezione "Status Crac".
 
-e scrive lo status nelle etichette "Tenda Ovest" e "Tenda Est" nella sezione "Status Crac".
-
-status_tende
+![Stato di CRaC](https://user-images.githubusercontent.com/29541165/168604362-b102ceb6-a7d4-4ad1-8b99-fda360a66254.png)
 
 I pulsanti sono attivi solo se lo status del Tetto è Aperto. L'attivazione delle tende non è vincolante per l'utilizzo di tutti gli altri controlli presenti in CRaC.
 
