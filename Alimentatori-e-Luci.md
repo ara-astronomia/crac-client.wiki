@@ -25,5 +25,11 @@ Allo spegnimento non interviene sul tracking del telescopio.
 
 *_Ricordiamo che il telescopio viene portato in posizione di flat e messo in modalità **_tracking OFF_** alla pressione del tasto Flat presente nella sezione [Control 3T](https://github.com/ara-astronomia/crac-client/wiki/Control-3T---Tetto-Tende-Telescopio)._
 
+***
+
+> _**Luce Cupola**_
+* Questo pulsante permette l'accensione dell'illuminazione di servizio della cupola, ed ha la possibilità di essere attivato automaticamente spuntando il check "Enable Autolight".
+* Con Autolight attivato, quando il telescopio sarà in fase di puntamento (slewing) le luci della cupola si accenderanno automaticamente per poi spegnersi quando lo strumento avrà raggiunto la posizione del target.
+* Questa funzione è stata implementata per permettere il controllo visivo del telescopio tramite le [video camere](https://github.com/ara-astronomia/crac-client/wiki/Video-Camere) di sorveglianza 
 
 * [pagina precedente ](https://github.com/ara-astronomia/crac-client/wiki/Tende) `     `[pagina seguente](https://github.com/ara-astronomia/crac-client/wiki/Power-CCD)
