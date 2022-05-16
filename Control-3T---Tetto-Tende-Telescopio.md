@@ -15,9 +15,17 @@ Il sistema è dotato di una serie di sicurezze, per cui la chiusura del tetto di
 * La quarta sicurezza deriva dalla lettura dell'altezza del telescopio. Qualora questa risulti essere maggiore dell'altezza di sicurezza il pulsante di comando del tetto resterà disabilitato e il tetto non potrà essere chiuso.
 ***
 > Telescopio:
+in questa sezione sono presenti quattro pulsanti.
+* Connessione: Permette la connessione di CRaC (server) al client (TheSkyX o Ekos). Rimane disabilitato fino all'accensione degli alimentatori. Il suo stato di on è evidenziato dal colore arancio.
 
-Allo stato del tetto è collegato anche il controllo delle tende.
-Lo stato di chiuso del tetto non permette l'attivazione delle tende
+* Sync: permette la sincronizzazione del telescopio alla prima accensione. Si basa sul calcolo del tempo trascorso dall'accensione per Power Telescopio (FS2) al momento della pressione del tasto Sync, partendo dall'assunto che il telescopio sia rimasto nella posizione di park raggiunta in occasione dell'ultimo utilizzo. È un metodo che probabilmente non verrà usato, ma che è stato pensato prima dell'istallazione di All Sky Plate Solve, attualmente in fase di test ma che sta dando i risultati auspicati. In futuro potrebbe essere eliminato
+
+* Flat: permette al telescopio di raggiungere la posizione di Flat. Al raggiungimento mette il telescopio nella condizione di No_tracking (velocità 0) e resta in questa condizione fino alla pressione del tasto Power Flat, per dare il tempo di impostare le sequenze di ripresa per i file di calibrazione.
+
+* Park: porta il telescopio nella posizione di park e lo mette nella condizione di No_tracking (velocità 0)
+
+* I pulsanti Sync, Park e Flat non cambiano di colore essendo delle condizioni volatili.
+* Allo stato del tetto è collegato anche il controllo del movimento delle tende. Lo stato di chiuso del tetto non permette l'attivazione delle tende
 ***
 pippo
 
