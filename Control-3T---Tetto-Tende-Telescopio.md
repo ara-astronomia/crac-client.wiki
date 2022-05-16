@@ -9,7 +9,7 @@ I dispositivi sono Tetto, Tende e Telescopio.
 * Una volta che l'apertura è completata è possibile richiudere il tetto premendo di nuovo il pulsante.
 
 Il sistema è dotato di una serie di sicurezze, per cui la chiusura del tetto dipende sempre dallo stato di queste ultime.
-* La prima sicurezza è costituita da coppie di fotocellule che controllano lo stato delle [tende](https://github.com/ara-astronomia/crac-client/wiki/Tende) e che intervengono nel caso in cui queste non risultassero completamente chiuse o possano in qualsiasi modo risultare d'intralcio allo scorrimento del tetto. E' una sicurezza hardware esterna a CRaC che agisce direttamente sul motore del tetto. In questo caso il pulsante di chiusura del tetto risulterebbe attivo.
+* La prima sicurezza è costituita da coppie di fotocellule che controllano lo stato delle tende e che intervengono nel caso in cui queste non risultassero completamente chiuse o possano in qualsiasi modo risultare d'intralcio allo scorrimento del tetto. E' una sicurezza hardware esterna a CRaC che agisce direttamente sul motore del tetto. In questo caso il pulsante di chiusura del tetto risulterebbe attivo.
 * La seconda sicurezza è costituita dalla lettura del valore di apertura delle tende che deve essere uguale a 0 . E' una sicurezza interna a CRaC, per tanto in questa condizione il pulsante di comando del tetto è disabilitato.
 * La terza sicurezza è costituita da micro-interruttori di fine corsa, che indicano se le tende sono completamente chiuse. E' una sicurezza interna a CRaC, per tanto in questa condizione  il pulsante di comando del tetto è disabilitato.
 * La quarta sicurezza deriva dalla lettura dell'altezza del telescopio. Qualora questa risulti essere maggiore dell'altezza di sicurezza il pulsante di comando del tetto resterà disabilitato e il tetto non potrà essere chiuso.
@@ -35,7 +35,7 @@ Lo stato delle tende è gestibile e controllabile in tre parti della gui.
 
 Sono presenti due pulsanti, uno relativo all'attivazione e uno alla calibrazione.
 
-L'attivazione delle tende rende attivi i comandi sui motori che ne controllano l'apertura/chiusura e gli encoder di lettura di posizione (grado di apertura delle tende). Una volta attivate le tende, CRaC legge la posizione del telescopio, comanda l'azionamento dei motori, scrive il valore di apertura raggiunto (aggioranamento dinamico) nella cornice "Tende" (etichette "Est" e "Ovest") della sezione grafica Stato Tende e visualizza graficamente il grado di apertura.
+L'attivazione delle tende rende attivi i comandi sui motori che ne controllano l'apertura/chiusura e gli encoder di lettura di posizione (grado di apertura delle tende). Una volta attivate le tende, CRaC legge la posizione del telescopio, comanda l'azionamento dei motori, scrive il valore di apertura raggiunto (aggioranamento dinamico) nella cornice "Tende" (etichette "Est" e "Ovest") della sezione grafica Stato Tende e visualizza graficamente il grado di apertura [Stato Tende](https://github.com/ara-astronomia/crac-client/wiki/Stato-Tende).
 
 I pulsanti sono attivi solo se lo status del Tetto è Aperto. L'attivazione delle tende non è vincolante per l'utilizzo di tutti gli altri controlli presenti in CRaC.
 
