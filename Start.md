@@ -15,7 +15,7 @@ Nelle dicerse sezioni sono presenti diversi elementi, quali tasti, etichette, gr
 > La finestra di rappresentazione della specola serve a visualizzare lo stato del tetto (aperto o chiuso) e lo stato delle tende la cui rappresentazione del grado di apertura viene dimamicamente aggiornata in tempo reale.
 * Grafica Meteo e Alimentazione
 > Gli strumenti (gauge) nella parte bassa della gui indicano in tempo reale le condizioni della temperatura, dell'umidità e del vento registrate dalla centralina meteo, lo strumento dell'alimentazione segnala lo stato della tensione di alimentazione.
-Lo scopo di questi strumenti non è solo quella di indicarci i valori letti. Al loro interno sono rappresentati anche dei limiti come spiegato nel capitolo [Dati Alimentazione](https://github.com/ara-astronomia/crac-client/wiki/Dati-Alimentazione) e [Dati Meteo](https://github.com/ara-astronomia/crac-client/wiki/Dati-Meteo)
+Lo scopo di questi strumenti non è solo quella di indicarci i valori letti. Al loro interno sono rappresentati anche dei limiti come spiegato nel capitolo [Dati Alimentazione](https://github.com/ara-astronomia/crac-client/wiki/Stato-Alimentazione---UPS) e [Dati Meteo](https://github.com/ara-astronomia/crac-client/wiki/Dati-Meteo)
 
 * [pagina seguente](https://github.com/ara-astronomia/crac-client/wiki/Control-3T---Tetto-Tende-Telescopio)
 
