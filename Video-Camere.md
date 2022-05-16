@@ -1,12 +1,17 @@
 In fase di sviluppo.
 
-E' prevista l'integrazione della camera Foscam.
-L'utilizzo della camera risulterà indispensabile nelle connessioni remote affinche si possano monitorare i movimenti del telescopio delle tende e del tetto.
+E' prevista l'integrazione di due video camere di sorveglianza.
+L'utilizzo della camera è indispensabile nell'utilizzo da remoto affinchè si possano monitorare i movimenti del telescopio delle tende e del tetto.
 
-Nella gui verrà realizzata una sezione per il controllo dei movimenti della camera tramite una serie di pulsanti (Pan Tilt), oltre al controllo dell'illuminazione IR.
+Nella sezione Videocamere sono presenti i tasti di controllo e di selezione delle camere
 
-La finestra Video sarà con molta probabilità attivata in maniera automatica durante le fasi di apertura e chiusura tetto e durante le fasi di Slewing del telescopio, questo per evitare un flusso di dati in trasmissione elevato quando questo non è richiesto, oltre ad evitare di occupare spazio fisico sul desktop remoto.
+![Videocamere](https://user-images.githubusercontent.com/29541165/168623548-c333360d-1c87-4eb8-a47a-c776c8434787.png)
 
-Pensiamo che sarà previsto comunque un pulsante manuale di apertura della finestra video.
+Nelle sottosezioni Camera 1 e Camera 2 è possibile connettere, nascondere o attivare l'illuminazione IR per la visione notturna di ogni singola camera separatamente.
+
+La Funzione Abilita Autodisplay permette la visualizzazione automatica del video ogni qualvolta il telescopio esegua una operazione di Slewing o in fase di moviemento di tende e tetto.
+
+La sezione Movimento Camera permette di selezionare la camera sulla quale azionare il Pan Tilt per il puntamento.
+
 
 * [pagina precedente ](https://github.com/ara-astronomia/crac-client/wiki/Gauge) `     `[Inizio](https://github.com/ara-astronomia/crac-client/wiki/Manuale-di-CRaC-(Control-Roof-and-Curtains-by-ARA))
