@@ -14,4 +14,4 @@ E' uno strumento di monitoraggio che ci permette di tenere sotto controllo la si
 
 
 
-* [pagina precedente ](https://github.com/ara-astronomia/crac-client/wiki/Stato-di-CRaC) `     `[pagina successiva](https://github.com/ara-astronomia/crac-client/wiki/Dati-Meteo)
+* [pagina precedente ](https://github.com/ara-astronomia/crac-client/wiki/Video-Camere) `     `[pagina successiva](https://github.com/ara-astronomia/crac-client/wiki/Dati-Meteo)
