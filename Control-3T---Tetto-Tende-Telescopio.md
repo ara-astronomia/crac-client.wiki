@@ -3,8 +3,9 @@
 All'interno di questa sezione ci sono 3 gruppi di controllo, ognuno dei quali dedicato ad un dispositivo.
 I dispositivi sono Tetto, Tende e Telescopio.
 > Tetto:
-* La funzione del pulsante è quella di aprire e chiudere il tetto scorrevole. Il pulsante puo assumere due stati, Chiuso (rosso) e Aperto (verde), durante le fasi di apertura e chiusura essendo questi stati intermedi viene disabilitato e non è cliccabile.
-* Alla pressione del pulsante Rosso-Chiuso, il tetto si apre, il pulsante diventa verde ed appare lo status di Aperto. La visualizzazione della grafica evidenzia un cielo stellato.
+* La funzione del pulsante è quella di aprire e chiudere il tetto scorrevole. Il pulsante puo assumere due stati, Chiuso (rosso) e Aperto (verde), e viene disabilitato durante le fasi di apertura e chiusura essendo questi stati intermedi.
+* Alla pressione del pulsante Rosso-Chiuso, il tetto si apre, il pulsante diventa verde ed appare lo status di Aperto. La visualizzazione della grafica evidenzia un cielo stellato (vedi [Stato Tende](https://github.com/ara-astronomia/crac-client/wiki/Stato-Tende)
+)
 
 * Una volta che l'apertura è completata è possibile richiudere il tetto premendo di nuovo il pulsante.
 
