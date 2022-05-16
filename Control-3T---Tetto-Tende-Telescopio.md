@@ -45,4 +45,4 @@ I pulsanti sono attivi solo se lo status del Tetto è Aperto. L'attivazione dell
 
 Il pulsante calibrazione provvede la lettura del valore degli encoder nella posizone di chiusura e in quella di apertura massima. E' una procedura di check e di ripristino dei corretti valori min e max. Qualora questi non corrispondano a quelli impostati CraC provvederà al loro ripristino. Si è pensato con questa procedura di ovviare ad eventuali errori di posizione derivanti da accumuli di errori meccanici.
 
-* [pagina precedente ](https://github.com/ara-astronomia/crac-client/wiki/Start) `     `[pagina seguente](https://github.com/ara-astronomia/crac-client/wiki/Video-Camere)
+* [pagina precedente ](https://github.com/ara-astronomia/crac-client/wiki/Start) `     `[pagina seguente](https://github.com/ara-astronomia/crac-client/wiki/Alimentatori-e-Luci)
