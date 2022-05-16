@@ -25,7 +25,9 @@ in questa sezione sono presenti quattro pulsanti.
 * Park: porta il telescopio nella posizione di park e lo mette nella condizione di No_tracking (velocità 0)
 
 * I pulsanti Sync, Park e Flat non cambiano di colore essendo delle condizioni volatili.
-Nella sezione Status Crac
+Nella sezione Status Crac.
+
+*Con CraC connesso i valori di Altezza ed Azimuth del telescopio sarannno visualizzati nella sezione [Stato Tende](https://github.com/ara-astronomia/crac-client/wiki/Stato-Tende).
 
 
 * Allo stato del tetto è collegato anche il controllo del movimento delle tende. Lo stato di chiuso del tetto non permette l'attivazione delle tende
