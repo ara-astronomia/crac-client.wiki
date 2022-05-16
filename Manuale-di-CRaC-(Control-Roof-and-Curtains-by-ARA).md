@@ -7,15 +7,11 @@ Benvenuti nel manuale di CRaC
 ***
 ## _**INDICE**_
 * [Start](https://github.com/ara-astronomia/crac-client/wiki/Start)
-* [Tetto](https://github.com/ara-astronomia/crac-client/wiki/Tetto)
-* [Telescopio](https://github.com/ara-astronomia/crac-client/wiki/Telescopio)
-* [Tende](https://github.com/ara-astronomia/crac-client/wiki/Tende)
-* [Power telescopio](https://github.com/ara-astronomia/crac-client/wiki/Power-Telescopio)
-* [Power CCD](https://github.com/ara-astronomia/crac-client/wiki/Power-CCD)
-* [Luce Flat](https://github.com/ara-astronomia/crac-client/wiki/Luce-Flat)
-* [Luce Cupola](https://github.com/ara-astronomia/crac-client/wiki/Luce-Cupola)
+* [Control 3T](https://github.com/ara-astronomia/crac-client/wiki/Control-3T---Tetto-Tende-Telescopio)
+* [Alimentatore e Luci](https://github.com/ara-astronomia/crac-client/wiki/Alimentatori-e-Luci)
+* [Stato Tende](https://github.com/ara-astronomia/crac-client/wiki/Stato-Tende)
 * [Stato di Crac](https://github.com/ara-astronomia/crac-client/wiki/Stato-di-CRaC)
-* [Dati Alimentazione](https://github.com/ara-astronomia/crac-client/wiki/Dati-Alimentazione)
+* [Stato Alimentazione UPS](https://github.com/ara-astronomia/crac-client/wiki/Stato-Alimentazione---UPS)
 * [Dati Meteo](https://github.com/ara-astronomia/crac-client/wiki/Dati-Meteo)
-* [Video Camera](https://github.com/ara-astronomia/crac-client/wiki/Video-Camera)
+* [Videocamere](https://github.com/ara-astronomia/crac-client/wiki/Video-Camere)
 
