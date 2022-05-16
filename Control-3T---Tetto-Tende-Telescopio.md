@@ -37,12 +37,11 @@ Lo stato delle tende è gestibile e controllabile in tre parti della gui.
 
 Sono presenti due pulsanti, uno relativo all'attivazione e uno alla calibrazione.
 
-L'attivazione delle tende rende attivi i comandi sui motori che ne controllano l'apertura/chiusura e gli encoder di lettura di posizione (grado di apertura delle tende). Una volta attivate le tende, CRaC legge la posizione del telescopio, comanda l'azionamento dei motori, scrive il valore di apertura raggiunto (aggioranamento dinamico) nella cornice "Tende" (etichette "Est" e "Ovest") della sezione grafica Stato Tende e visualizza graficamente il grado di apertura [Stato Tende](https://github.com/ara-astronomia/crac-client/wiki/Stato-Tende).
+L'attivazione delle tende rende attivi i comandi sui motori che ne controllano l'apertura/chiusura e gli encoder di lettura di posizione (grado di apertura delle tende). Una volta attivate CRaC leggerà la posizione del telescopio e comanderà l'azionamento dei motori che apriranno o chiuderanno le tende fino al raggiungimento del giusto grado di apertura. 
+La poszione delle tende sarà aggiornata in tempo reale e visibile nella sezione [Stato Tende](https://github.com/ara-astronomia/crac-client/wiki/Stato-Tende)
 
 I pulsanti sono attivi solo se lo status del Tetto è Aperto. L'attivazione delle tende non è vincolante per l'utilizzo di tutti gli altri controlli presenti in CRaC.
 
 Il pulsante calibrazione provvede la lettura del valore degli encoder nella posizone di chiusura e in quella di apertura massima. E' una procedura di check e di ripristino dei corretti valori min e max. Qualora questi non corrispondano a quelli impostati CraC provvederà al loro ripristino. Si è pensato con questa procedura di ovviare ad eventuali errori di posizione derivanti da accumuli di errori meccanici.
-
-![Stato Tende](https://user-images.githubusercontent.com/29541165/168603845-e8294e14-5f87-4b5c-99d4-a412bd897971.png)
 
 * [pagina precedente ](https://github.com/ara-astronomia/crac-client/wiki/Start) `     `[pagina seguente](https://github.com/ara-astronomia/crac-client/wiki/Telescopio)
