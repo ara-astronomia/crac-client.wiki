@@ -12,4 +12,4 @@ La parte relativa al telescopio presenta tre etichette.
 
 La parte relativa alle tende ci dice per ogni tenda se risulta Disattivata, Aperta o Chiusa. Lo stato Disattivo è anche evidenziato dal colore Rosso
 
-* [pagina precedente ](https://github.com/ara-astronomia/crac-client/wiki/Luce-Cupola) `     `[pagina seguente](https://github.com/ara-astronomia/crac-client/wiki/Gauge)
+* [pagina precedente ](https://github.com/ara-astronomia/crac-client/wiki/Stato-Tende) `     `[pagina seguente](https://github.com/ara-astronomia/crac-client/wiki/Gauge)
