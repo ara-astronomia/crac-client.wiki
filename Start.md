@@ -2,7 +2,10 @@
 
 ![gui-CRaC](https://user-images.githubusercontent.com/29541165/168596947-6cc74464-f5c6-4285-8f09-2e0437e0763e.png)
 
-La finestra di controllo presenta una serie di pulsanti, una serie di etichette di testo, una parte grafica per la visualizzazione dello stato della specola e un'altra parte grafica in cui sono riportate le condizioni meteo e lo stato dell'alimentazione gestita dal gruppo di continuità (UPS)
+La Gui (graphical user interface) è costituita da sette sezioni, ognuna delle quali deputata al controllo, sia operativo che di check, di tutte le diverse funzioni di CRaC.
+
+Nelle dicerse sezioni sono presenti diversi elementi, quali tasti, etichette, grafici e  menu di selezione.
+
 * Pulsanti
 > All'avvio dell'applicazione i pulsanti si presentano tutti di colore rosso, ad indicare lo stato di spento/chiuso/inattivo.
 > Ogni pulsante genera un cambio di stato del device a cui è dedicato, il cambio di colore evidenzia il cambio di stato del device
