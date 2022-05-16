@@ -1,6 +1,6 @@
 ## __**CRaC (Control Roof and Curtains)**__
 
-![CRaC_start](https://user-images.githubusercontent.com/29541165/157831259-940a2a4f-b61e-4d73-9693-625dec2d8894.png)
+![gui-CRaC](https://user-images.githubusercontent.com/29541165/168596947-6cc74464-f5c6-4285-8f09-2e0437e0763e.png)
 
 La finestra di controllo presenta una serie di pulsanti, una serie di etichette di testo, una parte grafica per la visualizzazione dello stato della specola e un'altra parte grafica in cui sono riportate le condizioni meteo e lo stato dell'alimentazione gestita dal gruppo di continuità (UPS)
 * Pulsanti
