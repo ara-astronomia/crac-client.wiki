@@ -6,7 +6,7 @@ I due UPS sono evidenziati dai titoli dei frames, con i nomi "Cupola" e "Control
 Nei frames troviamo gli status di parmentri degli UPS, Batterie, Tensione e presenza di Rete BT
 ### Batterie
 viene indicato il valore percentuale della carica della batteria dell'UPS. La barra di stato e il valore numerico cambiano di colore in funzione del valore raggiunto. 
-### Rete
+### Tensione
 viene indicato il valore della tensione di rete stabilizzata dall'UPS. La barra di stato e il valore numerico cambiano di colore in funzione del valore raggiunto. 
 
 ## Specifiche delle soglie di intervento e dei colori
