@@ -21,6 +21,9 @@ Viene indicata la presenza della Rete BT
 * Tensione
 1. tensione stabilizzata = a 230V +- 5%. Condizione di normale utilizzo, colore verde
 1. tensione stabilizzata = a 230V +- >5%. Condizione critica, colore rosso
+* Rete BT
+1. Presenza di rete BT. Condizione di normale utilizzo, colore verde
+1. Mancanza di Rete BT. Condizione critica, colore rosso
 
 ### Colori
 * Verde, rappresenta la normalità di utilizzo.
