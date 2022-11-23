@@ -2,7 +2,7 @@ Benvenuti nel manuale di CRaC
 
 **CRaC** è il sistema sviluppato in Python dall'ARA (Associazione Romana Astrofili) per il controllo del tetto scorrevole e delle tende antivento della specola dell'Osservatorio Astronomico Virginio Cesarini (157FrassoSabino) di Frasso Sabino (Ri).
 
-![gui-CRaC](https://user-images.githubusercontent.com/29541165/168235292-edc3850a-2d91-43dc-9aba-9489415597ba.png)
+![wiki_GUI_2 0_CRaC](https://user-images.githubusercontent.com/29541165/203545834-e4728839-17c7-4f89-b6a8-b315f39f6e3b.png)
 
 ***
 ## _**INDICE**_
