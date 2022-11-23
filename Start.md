@@ -1,6 +1,6 @@
 ## __**CRaC (Control Roof and Curtains)**__
 
-![test_visual_ProgressBar](https://user-images.githubusercontent.com/29541165/203510887-d7798015-c7c8-41db-8ce5-c9f2a59859bd.png)
+![wiki_GUI_2 0_CRaC](https://user-images.githubusercontent.com/29541165/203545564-a5d72a54-7059-4579-b736-8b95968faa16.png)
 
 
 La Gui (graphical user interface) è costituita da sette sezioni, ognuna delle quali deputata al controllo, sia operativo che di check, di tutte le diverse funzioni di CRaC.
