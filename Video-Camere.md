@@ -14,4 +14,4 @@ La Funzione Abilita Autodisplay permette la visualizzazione automatica del video
 La sezione Movimento Camera permette di selezionare la camera sulla quale azionare il Pan Tilt per il puntamento.
 
 
-* [pagina precedente ](https://github.com/ara-astronomia/crac-client/wiki/Stato-di-CRaC) `     `[pagina successiva ](https://github.com/ara-astronomia/crac-client/wiki/Stato-Alimentazione---UPS)
+* [pagina precedente ](https://github.com/ara-astronomia/crac-client/wiki/Stato-di-CRaC) `     `[pagina successiva ](https://github.com/ara-astronomia/crac-client/wiki/Stato-Rete-Alimentazione---UPS)
