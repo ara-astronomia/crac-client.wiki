@@ -1,5 +1,6 @@
 In questa sezione viene visualizzato lo stato della tensione di rete e la percentuale di carica degli accumulatori.
->![Stato_Alimentazione_UPS](https://user-images.githubusercontent.com/29541165/203515587-2c3578ff-f354-495b-98c5-23bd7562d870.png)
+
+![ups_wiki_CRaC](https://user-images.githubusercontent.com/29541165/203545395-9ef50585-5c08-4ae1-a7cf-daf64ca95ab6.png)
 
 Questa sezione rappresenta lo stato dei due UPS, quello dedicato alla gestione degli utilizzatori della Cupola e quello degli utilizzatori della Controll Room.
 I due UPS sono evidenziati dai titoli dei frames, con i nomi "Cupola" e "Control Room". 
