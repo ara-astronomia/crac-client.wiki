@@ -6,7 +6,7 @@ Benvenuti nel manuale di CRaC
 
 ***
 ## _**INDICE**_
-* [Descrizione delle Sezioni](https://github.com/ara-astronomia/crac-client/wiki/Start)
+* [Descrizione delle Sezioni](https://github.com/ara-astronomia/crac-client/wiki/Descrizione-delle-Sezioni)
 * [Control 3T](https://github.com/ara-astronomia/crac-client/wiki/Control-3T---Tetto-Tende-Telescopio)
 * [Alimentatore e Luci](https://github.com/ara-astronomia/crac-client/wiki/Alimentatori-e-Luci)
 * [Stato Tende](https://github.com/ara-astronomia/crac-client/wiki/Stato-Tende)
