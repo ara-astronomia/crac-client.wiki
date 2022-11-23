@@ -3,11 +3,13 @@ In questa sezione viene visualizzato lo stato della tensione di rete e la percen
 
 Questa sezione rappresenta lo stato dei due UPS, quello dedicato alla gestione degli utilizzatori della Cupola e quello degli utilizzatori della Controll Room.
 I due UPS sono evidenziati dai titoli dei frames, con i nomi "Cupola" e "Control Room". 
-Nei frames troviamo gli status di parmentri degli UPS, Batterie, Tensione e presenza di Rete BT
+Nei frames troviamo gli status di parmentri degli UPS, Batterie, Tensione e Rete BT
 ### Batterie
 viene indicato il valore percentuale della carica della batteria dell'UPS. La barra di stato e il valore numerico cambiano di colore in funzione del valore raggiunto. 
 ### Tensione
-viene indicato il valore della tensione di rete stabilizzata dall'UPS. La barra di stato e il valore numerico cambiano di colore in funzione del valore raggiunto. 
+viene indicato il valore della tensione di rete stabilizzata dall'UPS. La barra di stato e il valore numerico cambiano di colore in funzione del valore raggiunto.
+###Rete BT (titolo frame)
+Viene indicata la presenza della Rete BT
 
 ## Specifiche delle soglie di intervento e dei colori
 ### Soglie
@@ -31,7 +33,7 @@ Lo stato _**critico**_ (rosso) fa si che CRaC metta in sicurezza il sistema, pro
 * le tende vengono chiuse
 * il tetto viene chiuso
 
-### Colori label frame
+### Colori titolo frame
 * Verde, indica la presenza di Rete BT. Il sistema può essere utilizzato
 * Rosso, indica la mancanza di Rete BT. Il sistema, qualora si trovasse in fase attiva verrà messo a ricovero una volta raggiunta la soglia critica della percentuale di carica delle batterie, diversamente sarà inibito all'utilizzo 
 >Al ripristino delle normali condizioni sarà nuovamente possibile ricominciare ad utilizzare il telescopio
