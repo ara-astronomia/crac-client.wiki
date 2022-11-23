@@ -3,9 +3,9 @@
 ![wiki_GUI_2 0_CRaC](https://user-images.githubusercontent.com/29541165/203545564-a5d72a54-7059-4579-b736-8b95968faa16.png)
 
 
-La Gui (graphical user interface) è costituita da sette sezioni, ognuna delle quali deputata al controllo, sia operativo che di check, di tutte le diverse funzioni di CRaC.
+La Gui (graphical user interface) è costituita da sette sezioni, ognuna delle quali deputata al controllo, sia operativo che di check, di tutte le funzioni di CRaC.
 
-Nelle dicerse sezioni sono presenti diversi elementi, quali tasti, etichette, grafici e  menu di selezione.
+Nelle varie sezioni sono presenti diversi elementi, quali tasti, etichette, grafici e menu di selezione.
 
 * Pulsanti
 > All'avvio dell'applicazione i pulsanti si presentano tutti di colore rosso, ad indicare lo stato di spento/chiuso/inattivo.
