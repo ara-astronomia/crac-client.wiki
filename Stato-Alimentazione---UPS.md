@@ -1,17 +1,42 @@
-In questa sezione viene visualizzato lo stato della tensione di rete e la percentuale di caruica degli accumulatori residua.
+In questa sezione viene visualizzato lo stato della tensione di rete e la percentuale di carica degli accumulatori.
+>![Stato_Alimentazione_UPS](https://user-images.githubusercontent.com/29541165/203515587-2c3578ff-f354-495b-98c5-23bd7562d870.png)
 
-![Stato Alimentazione](https://user-images.githubusercontent.com/29541165/168626720-7976b09c-f483-413a-b901-7281377da1f0.png)
+Questa sezione rappresenta lo stato dei due UPS, quello dedicato alla gestione degli utilizzatori della Cupola e quello degli utilizzatori della Controll Room.
+I due UPS sono evidenziati dai titoli dei frames, con i nomi "Cupola" e "Control Room". 
+Nei frames troviamo gli status di parmentri degli UPS, Batterie, Tensione e presenza di Rete BT
+### Batterie
+viene indicato il valore percentuale della carica della batteria dell'UPS. La barra di stato e il valore numerico cambiano di colore in funzione del valore raggiunto. 
+### Rete
+viene indicato il valore della tensione di rete stabilizzata dall'UPS. La barra di stato e il valore numerico cambiano di colore in funzione del valore raggiunto. 
 
-### Tensione di Alimentazione
-questo strumento pone limiti di operabilità indiretta, le soglie non verranno raggiunte se non quando il gruppo di continuità avrà esaurito la riserva di carica.
-Per questo non appena l'UPS comunicherà a CRaC la mancanza della tensione della rete di distribuzione, il sistema verrà messo in sicurezza secondo la procedura descritta
+## Specifiche delle soglie di intervento e dei colori
+### Soglie
+* Carica batterie.
+1. carica maggiore del 60%. Condizione di normale ultilizzo, colore verde
+1. carica compresa tra il 30% e il 60%. Condizione di alert, colore arancio
+1. carica inferiore al 30%. Condizione critica, colore rosso
 
+* Tensione
+1. tensione stabilizzata = a 230V +- 5%. Condizione di normale utilizzo, colore verde
+1. tensione stabilizzata = a 230V +- >5%. Condizione critica, colore rosso
 
+### Colori
+* Verde, rappresenta la normalità di utilizzo.
+* Arancio, rappresenta la condizione di alert
+* Rosso, rappresenta la condizione critica che prevede la chiusura automatica del sistema o l'impossibilità di inizio di una sessione di lavoro.
 
-### Percentuale di carica residua
-questo strumento indica lòa percentuale di carica residuanegli accumulatori dell'UPS.
-E' uno strumento di monitoraggio che ci permette di tenere sotto controllo la situazione in caso di mancanza di tensione di rete.
+Lo stato **_alert_** (arancio) genera una condizione di avviso, ma non limita l'utilizzo di CRaC.
+Lo stato _**critico**_ (rosso) fa si che CRaC metta in sicurezza il sistema, provvedendo ad una serie di operazioni:
+* il telescopio viene mandato nella posizione di park
+* le tende vengono chiuse
+* il tetto viene chiuso
 
+### Colori label frame
+* Verde, indica la presenza di Rete BT. Il sistema può essere utilizzato
+* Rosso, indica la mancanza di Rete BT. Il sistema, qualora si trovasse in fase attiva verrà messo a ricovero una volta raggiunta la soglia critica della percentuale di carica delle batterie, diversamente sarà inibito all'utilizzo 
+>Al ripristino delle normali condizioni sarà nuovamente possibile ricominciare ad utilizzare il telescopio
+
+***
 
 
 * [pagina precedente ](https://github.com/ara-astronomia/crac-client/wiki/Video-Camere) `     `[pagina successiva](https://github.com/ara-astronomia/crac-client/wiki/Dati-Meteo)
