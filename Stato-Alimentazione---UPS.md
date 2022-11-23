@@ -8,7 +8,7 @@ Nei frames troviamo gli status di parmentri degli UPS, Batterie, Tensione e Rete
 viene indicato il valore percentuale della carica della batteria dell'UPS. La barra di stato e il valore numerico cambiano di colore in funzione del valore raggiunto. 
 ### Tensione
 viene indicato il valore della tensione di rete stabilizzata dall'UPS. La barra di stato e il valore numerico cambiano di colore in funzione del valore raggiunto.
-###Rete BT (titolo frame)
+### Rete BT (titolo frame)
 Viene indicata la presenza della Rete BT
 
 ## Specifiche delle soglie di intervento e dei colori
