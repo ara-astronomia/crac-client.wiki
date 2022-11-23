@@ -15,12 +15,12 @@ Le funzioni attualmente sviluppate sono descritte nella diverse sezioni della pr
 
 ***
 ## _**INDICE**_
-* [Descrizione delle Sezioni](https://github.com/ara-astronomia/crac-client/wiki/Descrizione-delle-Sezioni)
-* [Control 3T](https://github.com/ara-astronomia/crac-client/wiki/Control-3T---Tetto-Tende-Telescopio)
-* [Alimentatore e Luci](https://github.com/ara-astronomia/crac-client/wiki/Alimentatori-e-Luci)
-* [Stato Tende](https://github.com/ara-astronomia/crac-client/wiki/Stato-Tende)
-* [Stato di Crac](https://github.com/ara-astronomia/crac-client/wiki/Stato-di-CRaC)
-* [Videocamere](https://github.com/ara-astronomia/crac-client/wiki/Video-Camere)
-* [Rete Alimentazione UPS](https://github.com/ara-astronomia/crac-client/wiki/Stato-Rete-Alimentazione---UPS)
-* [Dati Meteo](https://github.com/ara-astronomia/crac-client/wiki/Dati-Meteo)
+* [1. Descrizione delle Sezioni](https://github.com/ara-astronomia/crac-client/wiki/1.-Descrizione-delle-Sezioni)
+* [2. Control 3T](https://github.com/ara-astronomia/crac-client/wiki/2.-Control-3T---Tetto-Tende-Telescopio)
+* [3. Alimentatore e Luci](https://github.com/ara-astronomia/crac-client/wiki/3.-Alimentatori-e-Luci)
+* [4. Stato Tende](https://github.com/ara-astronomia/crac-client/wiki/4.-Stato-Tende)
+* [5. Stato di Crac](https://github.com/ara-astronomia/crac-client/wiki/5.-Stato-di-CRaC)
+* [6. Videocamere](https://github.com/ara-astronomia/crac-client/wiki/6.-Video-Camere)
+* [7. Rete Alimentazione UPS](https://github.com/ara-astronomia/crac-client/wiki/7.-Stato-Rete-Alimentazione---UPS)
+* [8. Dati Meteo](https://github.com/ara-astronomia/crac-client/wiki/8.-Dati-Meteo)
 
