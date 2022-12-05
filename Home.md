@@ -23,4 +23,5 @@ Le funzioni attualmente sviluppate sono descritte nella diverse sezioni della pr
 * [6. Videocamere](https://github.com/ara-astronomia/crac-client/wiki/6.-Video-Camere)
 * [7. Rete Alimentazione UPS](https://github.com/ara-astronomia/crac-client/wiki/7.-Stato-Rete-Alimentazione---UPS)
 * [8. Dati Meteo](https://github.com/ara-astronomia/crac-client/wiki/8.-Dati-Meteo)
+* [9. Procedura di operabilità](https://github.com/ara-astronomia/crac-client/wiki/9.-Procedura-di-operabilit%C3%A0)
 
